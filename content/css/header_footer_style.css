@@ -1,0 +1,154 @@
+:root {
+    --color1:#12294b;
+    --color2:#77a8d3;
+    --color3:#a3cae2;
+    --color4:#4d5b63;
+    --color5:#eaebea;
+}
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: "Nunito", sans-serif;
+line-height: 1.6;
+color: #333;
+background-color: #f9f9f9;
+}
+
+/* Header Styles */
+
+header {
+background-color: var(--color1);
+text-align: center;
+}
+
+header nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+/* Logo Styles */
+
+.logo {
+margin: 10px 20px 0px 20px;
+}
+
+.logo img {
+width: 80px;
+height: 80px;
+}
+
+/* Navigation Links Styles */
+
+.nav-link {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.nav-bar {
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+}
+
+.nav-bar.left {
+margin-right: 20px;
+}
+
+.nav-bar.right {
+margin-left: 20px;
+}
+
+.nav-bar-item {
+margin-right: 20px;
+font-size: 15px;
+text-transform: uppercase;
+padding: 10px;
+border-bottom: 2px solid transparent;
+transition: border-bottom 0.2s ease-in-out;
+}
+
+.left .nav-bar-item:hover {
+border-bottom: 2px solid #fff;
+}
+
+.left .nav-bar-item a {
+color: #fff;
+text-decoration: none;
+}
+
+.nav-button{
+background-color: var(--color2);
+color: #fff;
+width: 150px;
+padding: 10px 20px;
+border-radius: 100px;
+}
+.nav-button:hover{
+background-color:var(--color3);
+color: black;
+}
+.right .nav-bar-item a{
+color: white;
+text-decoration: none;
+}
+.right .nav-button:hover a{
+color: black;
+font-weight: 600;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-left, .footer-center, .footer-right {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-left p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer-center p {
+    margin: 0;
+}
+
+.footer-center a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-center a:hover {
+    text-decoration: underline;
+}
+
+.footer-right .social-icon {
+    color: #fff;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer-right .social-icon:hover {
+    color: #ddd;
+}

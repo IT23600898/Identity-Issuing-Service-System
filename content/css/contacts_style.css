@@ -1,0 +1,76 @@
+.info{
+    padding: 50px 50px;
+    background-color: aliceblue;
+}
+.info .container{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+.info .container .form{
+    width: 50%;
+    padding: 30px 100px;
+    background-color: rgba(110, 125, 130, 0.2);
+    border-radius: 30px;
+    margin: 0px 20px;
+}
+.info .container .form h2{
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    letter-spacing: 5px;
+}
+.form-group{
+    margin: 10px 0px;
+}
+.form-item{
+    width: 100%;
+    height: 2.5rem;
+    border: white solid 0px;
+    border-radius: 10px;
+    padding: 0px 15px;
+    outline: none;
+}
+.textarea{
+    height: 12rem;
+}
+.form-submit-btn{
+    padding: 12px 30px;
+    background-color: var(--color1);
+    color:white;
+    cursor: pointer;
+    border:none;
+    border-radius: 10px
+}
+.notify{
+    text-align: center;
+    padding: 20px 100px;
+    background-color: rgba(0, 255, 0, 0.2);
+    border-radius: 10px;
+}
+.info .container .information{
+    width: 50%;
+    padding: 0px 40px;
+}
+.info .container .information .content h2{
+    font-size: 22px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+.info .container .information .content .info-box{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 30px 0px;
+    font-size: 22px;
+    background-color: #fff;
+    padding: 30px 20px;
+    border-radius: 30px;
+    box-shadow: lightgray 5px 5px 15px;
+}
+.error-message {
+    font-size: 14px;
+    color: red;
+    margin-top: 5px;
+}

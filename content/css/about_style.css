@@ -1,0 +1,92 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    height: 88vh;
+}
+.left-img{
+    width: 100%;
+    height: 100%;
+}
+.hero-img{
+    width: 100%;
+    height: 100%;
+}
+.right-text{
+    padding-top: 100px;
+    background-color: rgb(225, 225, 225);
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1{
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.our-services{
+    padding-top: 50px;
+    background-color: rgb(228, 228, 228);
+}
+
+.our-services h2{
+    font-size: 28px;
+    text-transform: uppercase;
+}
+.about-intro p, .our-mission p, .our-services p, .why-choose-us p, .our-values p, .contact-us p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.services-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.service-item {
+    flex: 1;
+    min-width: 280px;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    text-align: center;
+    border-radius: 30px;
+    height: 200px;
+}
+.service-item:hover{
+    background-color: black;
+    color: #f9f9f9;
+    transition: all 0.5s ease;
+}
+
+.why-choose-us ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+.why-choose-us li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.our-values{
+    background-color: rgb(228, 228, 228);
+}
+.contact-us a {
+    color: var(--color2);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-us a:hover {
+    text-decoration: underline;
+}
